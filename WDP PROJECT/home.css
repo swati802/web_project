@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.header {
+  height: 55px;
+  width: 100%;
+  background-color: rgba(31, 31, 30, 0.831);
+  color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+}
+
+.left {
+  padding-left: 1rem;
+  height: 50px;
+  width: 30%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  /* padding-bottom: 10px; */
+}
+
+.image {
+  height: 55px;
+  width: 55px;
+  background-image: url('resort\ \(1\).png');
+  background-size: cover;
+}
+
+.left p {
+  font-size: 15px;
+  margin-left: 30px;
+}
+
+.links {
+  width: 70%;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+
+.links li {
+  width: 100px;
+  font-size: 15px;
+  list-style-type: none;
+  /* margin: 2px ; */
+  /* color :rgb(0, 0, 0); */
+}
+.links li a {
+  display: inline;
+  font-size:1.9vh;
+  transition: all 0.2s;
+  text-decoration: none;
+  color: antiquewhite;
+}
+li a:hover {
+  color: rgb(190, 190, 121);
+  font-size: 1.91vh;
+}
+li a:active {
+  color: rgb(169, 140, 72);
+}
+
+.content {
+  height: 75vh;
+  width: 100%;
+  background-image: url('ChatGPT\ Image\ Jul\ 10\,\ 2025\,\ 03_27_01\ PM.png');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+  height: 40px;
+  width: 100%;
+  padding-left: 10px;
+  padding-bottom: 5px;
+  background-color: rgba(8, 134, 111, 0.687);
+  color: black;
+  font-weight: bolder;
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.menu {
+  height: 30px;
+  width: 30px;
+  background-image: url(list.png);
+  background-size: cover;
+}
+.book {
+  height: 30px;
+  width: 30px;
+  background-image: url(booking.png);
+  background-size: cover;
+}
+.map {
+  height: 30px;
+  width: 30px;
+  background-image: url(pin.png);
+  background-size: cover;
+}
+
+.call {
+  height: 30px;
+  width: 30px;
+  background-size: cover;
+  background-image: url(telephone-call.png);
+}
+
+.content2 {
+  padding-top: 70px;
+  /* height:fit-content; */
+  width: 100%;
+}
+.headings {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  padding-bottom: 2px;
+}
+.headings p {
+  font-family: Brother Signature;
+  font-size: 25px;
+  font-weight: 9;
+}
+.quality {
+  padding: 10px 15px;
+  font-size: large;
+}
+
+.content3 {
+  height: 50px;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rooms {
+  padding-top: 100px;
+  height: 150px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.rooms div {
+  height: 200px;
+  width: 200px;
+  box-shadow: 10px 10px 20px black;
+  transition: all 0.5s ease-in;
+}
+.rooms div:hover {
+  transform: scale(1.2);
+}
+
+.room {
+  height: 160px;
+  background-image: url(room.jpg);
+  background-size: cover;
+}
+
+.room2 {
+  background-image: url(room2.jpg);
+  background-size: cover;
+}
+
+.room3 {
+  background-image: url(nature.jpg);
+  background-size: cover;
+}
+.pool {
+  background-image: url(Lobby_B_op2_1_wfaceo.webp);
+  background-size: cover;
+}
+
+.dining {
+  background-image: url(Suite_Room_-_Sitting_Area_.webp);
+  background-size: cover;
+}
+
+.footer {
+  height: 500px;
+  width: 100%;
+  margin-top: 150px;
+  background-color: rgba(32, 131, 129, 0.455); /* #0a9396; */
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+
+.footer h1 {
+  margin-top: 30px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.footer h4 {
+  font-size: 25px;
+  font-weight: 10;
+  padding-bottom: 15px;
+}
+
+.footer p {
+  padding: 20px;
+  font-size: 25px;
+}
+.footer button {
+  width: 150px;
+  background-image: radial-gradient(rgb(61, 141, 61), green);
+  box-shadow: 10px 10px 10px rgb(0, 0, 0);
+  border-radius: 20px;
+  font-size: 30px;
+  font-family: "Times New Roman", Times, serif;
+}

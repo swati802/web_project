@@ -1,0 +1,13 @@
+.image{
+    height:600px;
+    width:100%;
+    background-image: url(nature.jpg);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+h4{
+    height:40px;
+    width: 500px;
+    font-size: 2rem;
+}
